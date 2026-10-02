@@ -9,6 +9,7 @@
 
 /* Секции страницы */
 @import './home.css';
+@import './news.css';
 @import './intro.css';
 @import './bluePrint.css';
 @import './technology.css';

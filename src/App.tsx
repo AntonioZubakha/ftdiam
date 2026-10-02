@@ -3,6 +3,7 @@ import { HashRouter as Router, Routes, Route } from 'react-router-dom'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import HomeSection from './components/sections/HomeSection'
+import NewsSection from './components/sections/NewsSection'
 import IntroSection from './components/sections/IntroSection'
 import TechnologySection from './components/sections/TechnologySection'
 import ProductsSection from './components/sections/ProductsSection'
@@ -13,6 +14,7 @@ import BluePrint from './components/sections/BluePrint'
 import ClientsSection from './components/sections/ClientsSection'
 import MerryChristmas from './components/MerryChristmas'
 import DiscountPage from './components/DiscountPage'
+import NewsPage from './components/NewsPage'
 
 
 // Import styles
@@ -58,6 +60,7 @@ const MainSite: React.FC = () => {
       // Get all sections as array and sort by their position
       const sections = [
         { id: 'home', element: document.getElementById('home') },
+        { id: 'news', element: document.getElementById('news') },
         { id: 'intro', element: document.getElementById('intro') },
         { id: 'technology', element: document.getElementById('technology') },
         { id: 'products', element: document.getElementById('products') },
@@ -128,6 +131,7 @@ const MainSite: React.FC = () => {
           
           <main className="no-gap-container main-container">
             <HomeSection scrollToSection={scrollToSection} />
+            <NewsSection />
             <IntroSection />
             <TechnologySection />
             <ProductsSection />
@@ -150,6 +154,7 @@ function App() {
     <Router>
       <Routes>
         <Route path="/" element={<MainSite />} />
+        <Route path="/news/:slug" element={<NewsPage />} />
         <Route path="/merry-christmas" element={<MerryChristmas />} />
         <Route path="/discount" element={<DiscountPage />} />
       </Routes>
