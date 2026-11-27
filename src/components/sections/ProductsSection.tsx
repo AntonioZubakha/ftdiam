@@ -29,14 +29,13 @@ const ProductsSection: React.FC = () => {
       title: "Advanced HPHT Diamond Substrates",
       image: "/images/photo1.11.png",
       specs: [
-        "Single-crystal CVD plates",
-        "Sizes: 3x3 mm to 30x30 mm",
-        "Thickness: 0.3-10 mm",
-        "Boron Concentration ≈ 0 ppb",
-        "Nitrogen Concentration ≈ 100 ppb",
-        "Dislocations density ≈ 10⁵⁻⁷cm⁻²",
+        "Type IIa single-crystal plates",
+        "Sizes: 3x3 mm to 15x15 mm",
+        "Thickness: 0.1-10 mm",
+        "Purity: ≤5 ppb Nitrogen",
+        "Dislocations: As low as 10¹ cm⁻²",
         "Surface: Polished up to 0.5 nm Ra",
-        "Customization: Shapes, sizes, orientation, miscut, polishing, etc."
+        "Customization: Shapes, sizes, doping, orientation, miscut, polishing, etc."
       ]
     },
     {
